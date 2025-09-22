@@ -1,0 +1,2 @@
+namespace MovieBooking.Application.DTOs;
+
